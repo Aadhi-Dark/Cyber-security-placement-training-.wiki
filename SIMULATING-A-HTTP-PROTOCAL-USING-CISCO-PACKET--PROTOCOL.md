@@ -3,12 +3,17 @@ Day: Tuesday
 Topic:simulating a http protocal using cisco packet prototcal
 
 step 1 : open cisco packet protocl
+
 step 2 : touch the pc icon in cisco
-step 1 : open cisco packet protocal
+
 step 3 : place the pc tab (3) in cisco
+
 step 4 : tap switch icon
+
 step 5 : tap server icon in cisco and add that one
+
 step 7 : allocate ip for all the pc and server
+
 step 8 : tap pc icon and tap web browser and search the ip address the senetence was shown successfully
 
 ![IMG-20240723-WA0047](https://github.com/user-attachments/assets/e555a1f1-8f89-49a6-b00c-702786a9c534)
